@@ -1,0 +1,774 @@
+rank,occ_code,title,score,onet_codes,title_source
+1,53-2011,"Airline Pilots, Copilots, and Flight Engineers",6.537287732178573,1,BLS
+2,19-2012,Physicists,5.907207271857144,1,BLS
+3,29-1067,Surgeons,5.779888380978573,1,BLS
+4,53-2012,Commercial Pilots,5.682002058649999,1,BLS
+5,53-2021,Air Traffic Controllers,5.680393888899997,1,BLS
+6,29-1021,"Dentists, General",5.414369679685715,1,BLS
+7,19-1021,Biochemists and Biophysicists,5.265075373857144,1,BLS
+8,29-1022,Oral and Maxillofacial Surgeons,5.206674825692859,1,BLS
+9,33-1021,First-Line Supervisors of Fire Fighting and Prevention Workers,5.206202396885715,2,BLS
+10,19-1022,Microbiologists,5.2029732813,1,BLS
+11,17-1011,"Architects, Except Landscape and Naval",5.195438089242858,1,BLS
+12,33-2011,Firefighters,5.086096030935714,2,BLS
+13,53-5021,"Captains, Mates, and Pilots of Water Vessels",5.050630164714285,3,BLS
+14,19-4092,Forensic Science Technicians,5.044608810378569,1,BLS
+15,19-3039,"Psychologists, All Other",4.953493965585717,1,BLS
+16,19-1029,"Biological Scientists, All Other",4.9427479422904765,3,BLS
+17,29-1061,Anesthesiologists,4.91529543807143,1,BLS
+18,29-2041,Emergency Medical Technicians and Paramedics,4.874580019385712,1,BLS
+19,17-2121,Marine Engineers and Naval Architects,4.8692973417428576,2,BLS
+20,17-2031,Biomedical Engineers,4.8492370354571435,1,BLS
+21,29-1069,"Physicians and Surgeons, All Other",4.841804371911904,12,BLS
+22,17-2041,Chemical Engineers,4.8098424167214295,1,BLS
+23,29-1041,Optometrists,4.782673245671428,1,BLS
+24,49-9095,Manufactured Building and Mobile Home Installers,4.758832052350001,1,BLS
+25,49-3011,Aircraft Mechanics and Service Technicians,4.748978026942858,1,BLS
+26,17-1022,Surveyors,4.714293739542859,2,BLS
+27,17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",4.7114699742,1,BLS
+28,17-2051,Civil Engineers,4.692035262867858,2,BLS
+29,33-1012,First-Line Supervisors of Police and Detectives,4.689690082099999,1,BLS
+30,19-2011,Astronomers,4.677863530771429,1,BLS
+31,33-2021,Fire Inspectors and Investigators,4.641744613171429,2,BLS
+32,33-3051,Police and Sheriff's Patrol Officers,4.641726017060716,2,BLS
+33,49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",4.628538196007144,1,BLS
+34,17-3024,Electro-Mechanical Technicians,4.627364132682143,2,BLS
+35,29-1151,Nurse Anesthetists,4.619306838057144,1,BLS
+36,19-2031,Chemists,4.617278055071429,1,BLS
+37,47-5031,"Explosives Workers, Ordnance Handling Experts, and Blasters",4.612821041271428,1,BLS
+38,19-1041,Epidemiologists,4.600922445885716,1,BLS
+39,53-4011,Locomotive Engineers,4.591996044114285,1,BLS
+40,17-2141,Mechanical Engineers,4.590369330392857,3,BLS
+41,51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",4.589075315871429,1,BLS
+42,49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",4.578989592942857,1,BLS
+43,29-1171,Nurse Practitioners,4.564973821342856,1,BLS
+44,29-1064,Obstetricians and Gynecologists,4.558185883885714,1,BLS
+45,49-9092,Commercial Divers,4.549947729185713,1,BLS
+46,27-1027,Set and Exhibit Designers,4.541949071592857,1,BLS
+47,17-2161,Nuclear Engineers,4.534750648192858,1,BLS
+48,19-2043,Hydrologists,4.527797710657143,1,BLS
+49,19-1042,"Medical Scientists, Except Epidemiologists",4.525502602385714,1,BLS
+50,29-1081,Podiatrists,4.521544530614285,1,BLS
+51,29-1063,"Internists, General",4.5117439297071416,1,BLS
+52,49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",4.510866454335715,1,BLS
+53,19-1013,Soil and Plant Scientists,4.5034919525857156,1,BLS
+54,17-2199,"Engineers, All Other",4.48848043098052,11,BLS
+55,15-2021,Mathematicians,4.477130262914286,1,BLS
+56,47-2111,Electricians,4.477047987221429,1,BLS
+57,19-4051,Nuclear Technicians,4.475519242042857,2,BLS
+58,17-2081,Environmental Engineers,4.47026363725,2,BLS
+59,11-9041,Architectural and Engineering Managers,4.462075175367858,2,BLS
+60,19-1032,Foresters,4.455476708842857,1,BLS
+61,19-2042,"Geoscientists, Except Hydrologists and Geographers",4.453809057685716,1,BLS
+62,17-2021,Agricultural Engineers,4.44742012077857,1,BLS
+63,19-3091,Anthropologists and Archeologists,4.4427020566642845,2,BLS
+64,53-5011,Sailors and Marine Oilers,4.442185457742858,1,BLS
+65,17-3025,Environmental Engineering Technicians,4.432777137314288,1,BLS
+66,19-1020,Biologists,4.429580988021429,1,O*NET
+67,17-2011,Aerospace Engineers,4.411810622578571,1,BLS
+68,33-3031,Fish and Game Wardens,4.408270011321429,1,BLS
+69,49-9044,Millwrights,4.40279673117143,1,BLS
+70,17-2131,Materials Engineers,4.397755713642857,1,BLS
+71,33-3052,Transit and Railroad Police,4.393799355521428,1,BLS
+72,25-9021,Farm and Home Management Advisors,4.380975469914286,1,BLS
+73,53-5031,Ship Engineers,4.38021002415,1,BLS
+74,11-9161,Emergency Management Directors,4.377247285171428,1,BLS
+75,17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",4.374930484257143,3,BLS
+76,51-4011,"Computer-Controlled Machine Tool Operators, Metal and Plastic",4.372411752635716,1,BLS
+77,53-5022,Motorboat Operators,4.3671327394285715,1,BLS
+78,29-1071,Physician Assistants,4.365285487567858,2,BLS
+79,19-2099,"Physical Scientists, All Other",4.363230309421429,1,BLS
+80,49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",4.3552865838642845,1,BLS
+81,43-9031,Desktop Publishers,4.351305385171429,1,BLS
+82,29-1131,Veterinarians,4.343934267714288,1,BLS
+83,27-2022,Coaches and Scouts,4.332391128585716,1,BLS
+84,19-1012,Food Scientists and Technologists,4.329889180657144,1,BLS
+85,49-9097,Signal and Track Switch Repairers,4.323734774542857,1,BLS
+86,19-2032,Materials Scientists,4.3124351221142865,1,BLS
+87,19-4093,Forest and Conservation Technicians,4.2999648676357145,1,BLS
+88,33-3021,Detectives and Criminal Investigators,4.29366267334143,5,BLS
+89,47-2221,Structural Iron and Steel Workers,4.269516035214286,1,BLS
+90,29-1141,Registered Nurses,4.266536884112858,5,BLS
+91,51-8011,Nuclear Power Reactor Operators,4.265223708385715,1,BLS
+92,29-9011,Occupational Health and Safety Specialists,4.263087919614286,1,BLS
+93,29-1065,"Pediatricians, General",4.25701979152857,1,BLS
+94,19-4091,"Environmental Science and Protection Technicians, Including Health",4.255278109685716,1,BLS
+95,49-3023,Automotive Service Technicians and Mechanics,4.254873737871428,2,BLS
+96,17-3027,Mechanical Engineering Technicians,4.245462202042856,2,BLS
+97,29-1181,Audiologists,4.244694814071429,1,BLS
+98,11-1011,Chief Executives,4.242040942128571,2,BLS
+99,13-1041,Compliance Officers,4.241795257792858,6,BLS
+100,45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4.2414825035232155,4,BLS
+101,27-1021,Commercial and Industrial Designers,4.234037806914287,1,BLS
+102,15-2011,Actuaries,4.231457455971429,1,BLS
+103,11-9021,Construction Managers,4.223985982714285,1,BLS
+104,17-3029,"Engineering Technicians, Except Drafters, All Other",4.223070150266884,11,BLS
+105,53-7032,Excavating and Loading Machine and Dragline Operators,4.218167777957143,1,BLS
+106,17-2171,Petroleum Engineers,4.212203355542858,1,BLS
+107,19-1011,Animal Scientists,4.209487765714287,1,BLS
+108,47-5011,"Derrick Operators, Oil and Gas",4.205558844385715,1,BLS
+109,29-1051,Pharmacists,4.195162851599999,1,BLS
+110,29-1062,Family and General Practitioners,4.1943911458857155,1,BLS
+111,49-9099,"Installation, Maintenance, and Repair Workers, All Other",4.190546127085714,1,BLS
+112,29-1023,Orthodontists,4.189499124628572,1,BLS
+113,11-3051,Industrial Production Managers,4.1857563742619055,6,BLS
+114,29-1066,Psychiatrists,4.16591902877857,1,BLS
+115,53-4041,Subway and Streetcar Operators,4.1615296368428565,1,BLS
+116,27-1011,Art Directors,4.156546519814286,1,BLS
+117,25-4012,Curators,4.155269003671428,1,BLS
+118,51-8099,"Plant and System Operators, All Other",4.153230599957143,3,BLS
+119,29-2091,Orthotists and Prosthetists,4.151696148292857,1,BLS
+120,41-9031,Sales Engineers,4.145074250385715,1,BLS
+121,29-1161,Nurse Midwives,4.1413788319,1,BLS
+122,53-2022,Airfield Operations Specialists,4.137748526899999,1,BLS
+123,17-2112,Industrial Engineers,4.131794253214286,2,BLS
+124,15-1121,Computer Systems Analysts,4.129917927307143,2,BLS
+125,49-2092,"Electric Motor, Power Tool, and Related Repairers",4.127966668235714,1,BLS
+126,49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",4.122482440100001,2,BLS
+127,29-1127,Speech-Language Pathologists,4.121142939535715,1,BLS
+128,53-1011,Aircraft Cargo Handling Supervisors,4.111338572685713,1,BLS
+129,33-1011,First-Line Supervisors of Correctional Officers,4.110478785764287,1,BLS
+130,29-9091,Athletic Trainers,4.104699514264286,1,BLS
+131,49-9081,Wind Turbine Service Technicians,4.098017872121429,1,BLS
+132,19-1031,Conservation Scientists,4.097490945571428,3,BLS
+133,29-1123,Physical Therapists,4.091603310000001,1,BLS
+134,19-4021,Biological Technicians,4.090444486421427,1,BLS
+135,19-4099,"Life, Physical, and Social Science Technicians, All Other",4.086082958904762,3,BLS
+136,47-5013,"Service Unit Operators, Oil, Gas, and Mining",4.082462922085714,1,BLS
+137,53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",4.080659406257143,1,BLS
+138,15-2041,Statisticians,4.079308955804763,3,BLS
+139,15-1111,Computer and Information Research Scientists,4.079040382285714,1,BLS
+140,49-3041,Farm Equipment Mechanics and Service Technicians,4.076598552857143,1,BLS
+141,19-2021,Atmospheric and Space Scientists,4.075285777514287,1,BLS
+142,19-3032,Industrial-Organizational Psychologists,4.074300080785715,1,BLS
+143,17-3026,Industrial Engineering Technicians,4.073312656792857,1,BLS
+144,47-4041,Hazardous Materials Removal Workers,4.0732347538785705,1,BLS
+145,19-2041,"Environmental Scientists and Specialists, Including Health",4.072895744660714,4,BLS
+146,49-9041,Industrial Machinery Mechanics,4.070487076042856,1,BLS
+147,19-1023,Zoologists and Wildlife Biologists,4.070360393064287,1,BLS
+148,51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",4.066236905835714,1,BLS
+149,47-4011,Construction and Building Inspectors,4.059838438692858,1,BLS
+150,23-1011,Lawyers,4.056625837100002,1,BLS
+151,13-2061,Financial Examiners,4.053826197471429,1,BLS
+152,19-3099,"Social Scientists and Related Workers, All Other",4.052862902178572,1,BLS
+153,53-4031,Railroad Conductors and Yardmasters,4.050728665657143,1,BLS
+154,11-9032,"Education Administrators, Elementary and Secondary School",4.0405427342,1,BLS
+155,17-2072,"Electronics Engineers, Except Computer",4.037622424835714,2,BLS
+156,47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,4.035493099342856,2,BLS
+157,29-1126,Respiratory Therapists,4.035078878228572,1,BLS
+158,17-1012,Landscape Architects,4.034602108592858,1,BLS
+159,51-6092,Fabric and Apparel Patternmakers,4.032669092414286,1,BLS
+160,51-8092,Gas Plant Operators,4.027760837635714,1,BLS
+161,29-1011,Chiropractors,4.027092677128571,1,BLS
+162,11-9151,Social and Community Service Managers,4.026986008042858,1,BLS
+163,25-1032,"Engineering Teachers, Postsecondary",4.022864174971428,1,BLS
+164,49-9051,Electrical Power-Line Installers and Repairers,4.012180416657142,1,BLS
+165,11-9013,"Farmers, Ranchers, and Other Agricultural Managers",4.006540223678571,3,BLS
+166,47-5012,"Rotary Drill Operators, Oil and Gas",4.003352838614285,1,BLS
+167,29-2011,Medical and Clinical Laboratory Technologists,4.002591918260714,4,BLS
+168,33-2022,Forest Fire Inspectors and Prevention Specialists,4.001878915885714,1,BLS
+169,17-3021,Aerospace Engineering and Operations Technicians,4.001080591757144,1,BLS
+170,29-1124,Radiation Therapists,3.998883719800001,1,BLS
+171,19-3051,Urban and Regional Planners,3.996799886342859,1,BLS
+172,19-4031,Chemical Technicians,3.9962806153357153,1,BLS
+173,15-1142,Network and Computer Systems Administrators,3.993605456364286,1,BLS
+174,49-9062,Medical Equipment Repairers,3.9935914585142864,1,BLS
+175,25-1072,"Nursing Instructors and Teachers, Postsecondary",3.9902841603571426,1,BLS
+176,47-5081,Helpers--Extraction Workers,3.9902159909714285,1,BLS
+177,17-2071,Electrical Engineers,3.987061787328572,1,BLS
+178,15-2031,Operations Research Analysts,3.9865831959857148,1,BLS
+179,25-2032,"Career/Technical Education Teachers, Secondary School",3.9857595844999993,1,BLS
+180,53-4012,Locomotive Firers,3.9823432445785722,1,BLS
+181,49-2091,Avionics Technicians,3.9802094149642864,1,BLS
+182,51-9011,Chemical Equipment Operators and Tenders,3.9799670640928575,1,BLS
+183,29-9099,"Healthcare Practitioners and Technical Workers, All Other",3.9756185983357137,1,BLS
+184,51-8091,Chemical Plant and System Operators,3.9754108872285703,1,BLS
+185,33-3012,Correctional Officers and Jailers,3.9731564908571437,1,BLS
+186,27-1025,Interior Designers,3.950197877221429,1,BLS
+187,29-2056,Veterinary Technologists and Technicians,3.9457004287357145,1,BLS
+188,47-5041,Continuous Mining Machine Operators,3.9418624857285702,1,BLS
+189,29-1199,"Health Diagnosing and Treating Practitioners, All Other",3.940503952128571,3,BLS
+190,23-1023,"Judges, Magistrate Judges, and Magistrates",3.940457267642857,1,BLS
+191,19-3092,Geographers,3.9397563000000004,1,BLS
+192,21-1014,Mental Health Counselors,3.9374178307000003,1,BLS
+193,49-3043,Rail Car Repairers,3.9342916098500007,1,BLS
+194,17-3022,Civil Engineering Technicians,3.9323151056571435,1,BLS
+195,29-1128,Exercise Physiologists,3.9318757077928566,1,BLS
+196,17-3023,Electrical and Electronics Engineering Technicians,3.9262507632321424,2,BLS
+197,49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",3.926012863614286,1,BLS
+198,51-4012,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",3.925921060757144,1,BLS
+199,21-2011,Clergy,3.925679061707144,1,BLS
+200,51-1011,First-Line Supervisors of Production and Operating Workers,3.9231124439785723,1,BLS
+201,11-3131,Training and Development Managers,3.9212775837857143,1,BLS
+202,45-2011,Agricultural Inspectors,3.920290988742857,1,BLS
+203,27-4031,"Camera Operators, Television, Video, and Motion Picture",3.918914153885714,1,BLS
+204,53-3032,Heavy and Tractor-Trailer Truck Drivers,3.9176084706357144,1,BLS
+205,53-7021,Crane and Tower Operators,3.9157985512142868,1,BLS
+206,11-2011,Advertising and Promotions Managers,3.913107110292857,1,BLS
+207,53-7121,"Tank Car, Truck, and Ship Loaders",3.9090352568928566,1,BLS
+208,29-2032,Diagnostic Medical Sonographers,3.9081904353999994,1,BLS
+209,51-9082,Medical Appliance Technicians,3.9057597550785723,1,BLS
+210,49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,3.9056665207000005,1,BLS
+211,27-3041,Editors,3.8979884757785705,1,BLS
+212,13-1081,Logisticians,3.894634611476191,3,BLS
+213,29-1024,Prosthodontists,3.8912061071500004,1,BLS
+214,47-5021,"Earth Drillers, Except Oil and Gas",3.8905167657785715,1,BLS
+215,25-1031,"Architecture Teachers, Postsecondary",3.889610336257144,1,BLS
+216,29-9092,Genetic Counselors,3.8843987904357147,1,BLS
+217,29-2061,Licensed Practical and Licensed Vocational Nurses,3.8786672452428577,1,BLS
+218,47-2152,"Plumbers, Pipefitters, and Steamfitters",3.8737414786928577,2,BLS
+219,47-2011,Boilermakers,3.8731377383928582,1,BLS
+220,21-1023,Mental Health and Substance Abuse Social Workers,3.872109140214286,1,BLS
+221,29-2031,Cardiovascular Technologists and Technicians,3.866800740478571,1,BLS
+222,29-2054,Respiratory Therapy Technicians,3.865694412549999,1,BLS
+223,11-9033,"Education Administrators, Postsecondary",3.8602173926571433,1,BLS
+224,29-1122,Occupational Therapists,3.8585858892535727,2,BLS
+225,25-9031,Instructional Coordinators,3.852003271735715,2,BLS
+226,11-2021,Marketing Managers,3.8511492947642854,1,BLS
+227,17-3031,Surveying and Mapping Technicians,3.847435172060715,2,BLS
+228,11-3031,Financial Managers,3.8466840563749995,2,BLS
+229,43-5031,"Police, Fire, and Ambulance Dispatchers",3.844670402785715,1,BLS
+230,33-9021,Private Detectives and Investigators,3.8430968072714293,1,BLS
+231,29-2055,Surgical Technologists,3.8396979844785712,1,BLS
+232,11-9121,Natural Sciences Managers,3.8376795175023815,3,BLS
+233,51-8013,Power Plant Operators,3.8348897474857155,1,BLS
+234,51-8012,Power Distributors and Dispatchers,3.8336582291428583,1,BLS
+235,19-3022,Survey Researchers,3.8326490011999996,1,BLS
+236,11-9081,Lodging Managers,3.8320782076571422,1,BLS
+237,29-2035,Magnetic Resonance Imaging Technologists,3.8258218531214285,1,BLS
+238,27-4012,Broadcast Technicians,3.824428634328571,1,BLS
+239,47-4061,Rail-Track Laying and Maintenance Equipment Operators,3.8194709019285717,1,BLS
+240,27-1022,Fashion Designers,3.8166703944928577,1,BLS
+241,15-1141,Database Administrators,3.8158524264285716,1,BLS
+242,49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",3.812982528778572,1,BLS
+243,11-9199,"Managers, All Other",3.803627107653968,9,BLS
+244,27-2012,Producers and Directors,3.8023269706171434,5,BLS
+245,37-2021,Pest Control Workers,3.797542944814287,1,BLS
+246,25-1052,"Chemistry Teachers, Postsecondary",3.7969789166642864,1,BLS
+247,27-1014,Multimedia Artists and Animators,3.7950850926857136,1,BLS
+248,29-9012,Occupational Health and Safety Technicians,3.7946675419,1,BLS
+249,11-9071,Gaming Managers,3.792197886335713,1,BLS
+250,51-6093,Upholsterers,3.7907705578714297,1,BLS
+251,11-3021,Computer and Information Systems Managers,3.7903693194928563,1,BLS
+252,51-4041,Machinists,3.7895304227071436,1,BLS
+253,27-4021,Photographers,3.787556918457144,1,BLS
+254,15-1132,"Software Developers, Applications",3.786563251528571,1,BLS
+255,11-3121,Human Resources Managers,3.7812312809285715,1,BLS
+256,29-2099,"Health Technologists and Technicians, All Other",3.779625221691072,4,BLS
+257,13-1121,"Meeting, Convention, and Event Planners",3.7791398700785708,1,BLS
+258,49-3092,Recreational Vehicle Service Technicians,3.775669235957144,1,BLS
+259,13-1161,Market Research Analysts and Marketing Specialists,3.7748507079642866,1,BLS
+260,29-1125,Recreational Therapists,3.7724795760285716,3,BLS
+261,47-5061,"Roof Bolters, Mining",3.767700559457144,1,BLS
+262,17-2061,Computer Hardware Engineers,3.7654375525000012,1,BLS
+263,53-6051,Transportation Inspectors,3.7651428124404767,3,BLS
+264,49-9063,Musical Instrument Repairers and Tuners,3.7645882036000016,1,BLS
+265,47-4021,Elevator Installers and Repairers,3.76248071285,1,BLS
+266,23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",3.7619290493928577,1,BLS
+267,53-7072,"Pump Operators, Except Wellhead Pumpers",3.7571931762142854,1,BLS
+268,25-2054,"Special Education Teachers, Secondary School",3.7522630810071433,1,BLS
+269,51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",3.751440221335715,1,BLS
+270,15-1143,Computer Network Architects,3.749372513364287,2,BLS
+271,29-1031,Dietitians and Nutritionists,3.7486031643999995,1,BLS
+272,53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",3.7481232591428566,1,BLS
+273,29-2033,Nuclear Medicine Technologists,3.742257929735715,1,BLS
+274,43-9111,Statistical Assistants,3.740491083903571,2,BLS
+275,47-2031,Carpenters,3.7377457434928583,2,BLS
+276,33-9093,Transportation Security Screeners,3.7353977011714288,1,BLS
+277,27-3021,Broadcast News Analysts,3.7345756491428577,1,BLS
+278,25-2021,"Elementary School Teachers, Except Special Education",3.7339507360428583,1,BLS
+279,51-7011,Cabinetmakers and Bench Carpenters,3.732273979285714,1,BLS
+280,17-1021,Cartographers and Photogrammetrists,3.731381893928571,1,BLS
+281,51-2091,Fiberglass Laminators and Fabricators,3.7311840779785714,1,BLS
+282,11-2031,Public Relations and Fundraising Managers,3.726250580399999,1,BLS
+283,43-9011,Computer Operators,3.7243276076071417,1,BLS
+284,45-3011,Fishers and Related Fishing Workers,3.7229147901214286,1,BLS
+285,51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",3.7223987896571438,1,BLS
+286,25-9011,Audio-Visual and Multimedia Collections Specialists,3.722118470128572,1,BLS
+287,17-3011,Architectural and Civil Drafters,3.717653376342857,2,BLS
+288,25-4013,Museum Technicians and Conservators,3.71753502232857,1,BLS
+289,25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",3.716132801271428,1,BLS
+290,37-3013,Tree Trimmers and Pruners,3.714847671464286,1,BLS
+291,13-2099,"Financial Specialists, All Other",3.7141133717285726,3,BLS
+292,53-6041,Traffic Technicians,3.7126967266571427,1,BLS
+293,11-3061,Purchasing Managers,3.702203057064287,1,BLS
+294,53-3041,Taxi Drivers and Chauffeurs,3.700644113585714,1,BLS
+295,29-2034,Radiologic Technologists,3.7001708749714286,1,BLS
+296,13-2011,Accountants and Auditors,3.6984755799999993,2,BLS
+297,19-4041,Geological and Petroleum Technicians,3.691195744303572,2,BLS
+298,25-1054,"Physics Teachers, Postsecondary",3.690911999121429,1,BLS
+299,21-1013,Marriage and Family Therapists,3.6903537771571426,1,BLS
+300,21-1012,"Educational, Guidance, School, and Vocational Counselors",3.6852807432571417,1,BLS
+301,49-2097,Electronic Home Entertainment Equipment Installers and Repairers,3.679612502957144,1,BLS
+302,25-1021,"Computer Science Teachers, Postsecondary",3.677205593228572,1,BLS
+303,21-1021,"Child, Family, and School Social Workers",3.6745513203142863,1,BLS
+304,19-3011,Economists,3.670075258107144,2,BLS
+305,49-9071,"Maintenance and Repair Workers, General",3.6678796406857144,1,BLS
+306,25-2059,"Special Education Teachers, All Other",3.6642462657571424,1,BLS
+307,53-1031,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,3.6634441257142867,1,BLS
+308,11-2022,Sales Managers,3.663346871800001,1,BLS
+309,11-9111,Medical and Health Services Managers,3.661019703399999,1,BLS
+310,47-4099,"Construction and Related Workers, All Other",3.6593033522357157,2,BLS
+311,51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",3.656996659992858,1,BLS
+312,27-4011,Audio and Video Equipment Technicians,3.6567391809999985,1,BLS
+313,49-3051,Motorboat Mechanics and Service Technicians,3.652226955007144,1,BLS
+314,21-1022,Healthcare Social Workers,3.651506183164286,1,BLS
+315,47-5042,Mine Cutting and Channeling Machine Operators,3.6506340026500004,1,BLS
+316,29-2012,Medical and Clinical Laboratory Technicians,3.6500720579642856,1,BLS
+317,51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",3.643730440021428,1,BLS
+318,19-3031,"Clinical, Counseling, and School Psychologists",3.642207407266667,3,BLS
+319,25-1063,"Economics Teachers, Postsecondary",3.6415302905714286,1,BLS
+320,19-4011,Agricultural and Food Science Technicians,3.6410946481964293,2,BLS
+321,51-4051,Metal-Refining Furnace Operators and Tenders,3.637316138378572,1,BLS
+322,15-1199,"Computer Occupations, All Other",3.6361539792064934,11,BLS
+323,53-7071,Gas Compressor and Gas Pumping Station Operators,3.6348863864785717,1,BLS
+324,27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",3.6274437737571423,1,BLS
+325,51-7031,"Model Makers, Wood",3.620530221764286,1,BLS
+326,35-1011,Chefs and Head Cooks,3.6165553056357145,1,BLS
+327,13-1199,"Business Operations Specialists, All Other",3.6139357464333344,6,BLS
+328,15-1134,Web Developers,3.6110213976000005,1,BLS
+329,27-4032,Film and Video Editors,3.6106795818571418,1,BLS
+330,47-2211,Sheet Metal Workers,3.6080888332642864,1,BLS
+331,47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,3.607874566828571,1,BLS
+332,27-4014,Sound Engineering Technicians,3.6012755421642852,1,BLS
+333,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",3.6010002875928566,1,BLS
+334,45-4011,Forest and Conservation Workers,3.6009460165928586,1,BLS
+335,21-1094,Community Health Workers,3.5994780284928583,1,BLS
+336,25-4021,Librarians,3.5973927650000004,1,BLS
+337,49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",3.596851403514286,1,BLS
+338,53-4021,"Railroad Brake, Signal, and Switch Operators",3.594840444264286,1,BLS
+339,25-1041,"Agricultural Sciences Teachers, Postsecondary",3.5937105716357145,1,BLS
+340,49-9031,Home Appliance Repairers,3.593273085964285,1,BLS
+341,47-2231,Solar Photovoltaic Installers,3.591827270428571,1,BLS
+342,11-9039,"Education Administrators, All Other",3.587986581346429,2,BLS
+343,45-4021,Fallers,3.578716144435715,1,BLS
+344,51-8031,Water and Wastewater Treatment Plant and System Operators,3.5786688868071437,1,BLS
+345,45-4023,Log Graders and Scalers,3.5752026842571425,1,BLS
+346,37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",3.574279818514286,1,BLS
+347,25-2023,"Career/Technical Education Teachers, Middle School",3.574211259557144,1,BLS
+348,13-2021,Appraisers and Assessors of Real Estate,3.564358126839286,2,BLS
+349,45-4022,Logging Equipment Operators,3.5605831108428583,1,BLS
+350,53-7011,Conveyor Operators and Tenders,3.5600086358214296,1,BLS
+351,25-1042,"Biological Science Teachers, Postsecondary",3.557738049400001,1,BLS
+352,11-3071,"Transportation, Storage, and Distribution Managers",3.556783970952381,3,BLS
+353,17-3013,Mechanical Drafters,3.556294635914287,1,BLS
+354,51-7021,Furniture Finishers,3.546650983171429,1,BLS
+355,13-1151,Training and Development Specialists,3.5463903811071447,1,BLS
+356,15-1122,Information Security Analysts,3.543648868585715,1,BLS
+357,13-2051,Financial Analysts,3.541588526071429,1,BLS
+358,13-1051,Cost Estimators,3.5402279932071434,1,BLS
+359,53-7041,Hoist and Winch Operators,3.538533826585714,1,BLS
+360,13-2041,Credit Analysts,3.5359149201642848,1,BLS
+361,25-1121,"Art, Drama, and Music Teachers, Postsecondary",3.531653927657143,1,BLS
+362,13-1111,Management Analysts,3.5257035297142862,1,BLS
+363,39-5091,"Makeup Artists, Theatrical and Performance",3.5239127418285716,1,BLS
+364,49-9011,Mechanical Door Repairers,3.521435343392858,1,BLS
+365,49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",3.5202276108857147,2,BLS
+366,49-3052,Motorcycle Mechanics,3.5198074615785733,1,BLS
+367,25-1061,"Anthropology and Archeology Teachers, Postsecondary",3.5192020386000005,1,BLS
+368,51-7032,"Patternmakers, Wood",3.5154056388500003,1,BLS
+369,49-9094,Locksmiths and Safe Repairers,3.5148572013928554,1,BLS
+370,51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",3.5133014016214275,1,BLS
+371,47-4051,Highway Maintenance Workers,3.5119404452142846,1,BLS
+372,15-1152,Computer Network Support Specialists,3.506351299307143,1,BLS
+373,39-4031,"Morticians, Undertakers, and Funeral Directors",3.5063118340428576,1,BLS
+374,25-2053,"Special Education Teachers, Middle School",3.506284666457145,1,BLS
+375,27-2021,Athletes and Sports Competitors,3.5002211292642853,1,BLS
+376,51-4194,"Tool Grinders, Filers, and Sharpeners",3.4995681592000007,1,BLS
+377,51-9071,Jewelers and Precious Stone and Metal Workers,3.492502898688096,3,BLS
+378,51-4111,Tool and Die Makers,3.4915923247571437,1,BLS
+379,29-2092,Hearing Aid Specialists,3.4915213137785717,1,BLS
+380,27-2032,Choreographers,3.4898806438999994,1,BLS
+381,41-9022,Real Estate Sales Agents,3.4843369589642883,1,BLS
+382,41-1012,First-Line Supervisors of Non-Retail Sales Workers,3.482347235507143,1,BLS
+383,25-1011,"Business Teachers, Postsecondary",3.4822269882571435,1,BLS
+384,39-2011,Animal Trainers,3.4774623221714287,1,BLS
+385,49-2098,Security and Fire Alarm Systems Installers,3.473533345035715,1,BLS
+386,47-2073,Operating Engineers and Other Construction Equipment Operators,3.4686745644285724,1,BLS
+387,51-4192,"Layout Workers, Metal and Plastic",3.46669962085,1,BLS
+388,25-2022,"Middle School Teachers, Except Special and Career/Technical Education",3.4666716975857157,1,BLS
+389,21-1011,Substance Abuse and Behavioral Disorder Counselors,3.4644843557714284,1,BLS
+390,25-2052,"Special Education Teachers, Kindergarten and Elementary School",3.463911070642857,1,BLS
+391,15-1151,Computer User Support Specialists,3.4638413744285717,1,BLS
+392,27-2041,Music Directors and Composers,3.460761839571429,2,BLS
+393,51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",3.460055739707143,1,BLS
+394,49-2011,"Computer, Automated Teller, and Office Machine Repairers",3.4569575431142865,1,BLS
+395,49-9098,"Helpers--Installation, Maintenance, and Repair Workers",3.456736568857143,1,BLS
+396,13-1075,Labor Relations Specialists,3.45512795645,1,BLS
+397,11-9031,"Education Administrators, Preschool and Childcare Center/Program",3.4548647082714283,1,BLS
+398,49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,3.4547565143428574,1,BLS
+399,29-2053,Psychiatric Technicians,3.4536655884999994,1,BLS
+400,51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",3.4533150021499996,1,BLS
+401,51-9193,Cooling and Freezing Equipment Operators and Tenders,3.4494170892857143,1,BLS
+402,51-4061,"Model Makers, Metal and Plastic",3.4446552300142863,1,BLS
+403,39-9011,Childcare Workers,3.442988988539286,2,BLS
+404,25-1043,"Forestry and Conservation Science Teachers, Postsecondary",3.440242670514287,1,BLS
+405,51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",3.4395354688857127,1,BLS
+406,49-9052,Telecommunications Line Installers and Repairers,3.438961751628572,1,BLS
+407,51-9121,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",3.4332657700000007,1,BLS
+408,31-2021,Physical Therapist Assistants,3.431938798192858,1,BLS
+409,13-1031,"Claims Adjusters, Examiners, and Investigators",3.4276185991499997,2,BLS
+410,41-2022,Parts Salespersons,3.4247646493214288,1,BLS
+411,25-1071,"Health Specialties Teachers, Postsecondary",3.424752281528571,1,BLS
+412,53-3022,"Bus Drivers, School or Special Client",3.4240391407285724,1,BLS
+413,13-2052,Personal Financial Advisors,3.421636664228571,1,BLS
+414,51-5112,Printing Press Operators,3.4193300759714296,1,BLS
+415,51-5113,Print Binding and Finishing Workers,3.415122541628571,1,BLS
+416,25-1082,"Library Science Teachers, Postsecondary",3.414986801392856,1,BLS
+417,51-9151,Photographic Process Workers and Processing Machine Operators,3.4111278905357136,1,BLS
+418,25-3011,Adult Basic and Secondary Education and Literacy Teachers and Instructors,3.410938388071429,1,BLS
+419,47-2072,Pile-Driver Operators,3.4102164716285714,1,BLS
+420,51-8021,Stationary Engineers and Boiler Operators,3.4098208294500005,1,BLS
+421,25-1123,"English Language and Literature Teachers, Postsecondary",3.4090799791142854,1,BLS
+422,33-9099,"Protective Service Workers, All Other",3.406218375135715,1,BLS
+423,47-4091,Segmental Pavers,3.406028827864286,1,BLS
+424,25-1022,"Mathematical Science Teachers, Postsecondary",3.4041159512285715,1,BLS
+425,51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",3.403926294950001,1,BLS
+426,11-3011,Administrative Services Managers,3.3997243018142855,1,BLS
+427,47-2044,Tile and Marble Setters,3.3897474195642863,1,BLS
+428,25-1112,"Law Teachers, Postsecondary",3.389239748571429,1,BLS
+429,45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",3.382437583357142,1,BLS
+430,49-9096,Riggers,3.3822150166000013,1,BLS
+431,13-2031,Budget Analysts,3.3814558480785717,1,BLS
+432,41-3031,"Securities, Commodities, and Financial Services Sales Agents",3.3802362341190473,3,BLS
+433,49-9043,"Maintenance Workers, Machinery",3.379548414664286,1,BLS
+434,25-2011,"Preschool Teachers, Except Special Education",3.3784934379071436,1,BLS
+435,27-3091,Interpreters and Translators,3.375752962985715,1,BLS
+436,49-3021,Automotive Body and Related Repairers,3.3731392525999997,1,BLS
+437,25-1053,"Environmental Science Teachers, Postsecondary",3.371269786600001,1,BLS
+438,27-2023,"Umpires, Referees, and Other Sports Officials",3.366819227378572,1,BLS
+439,51-2031,Engine and Other Machine Assemblers,3.366542540714286,1,BLS
+440,29-2081,"Opticians, Dispensing",3.3648100523857143,1,BLS
+441,51-9191,Adhesive Bonding Machine Operators and Tenders,3.3635845493500014,1,BLS
+442,41-1011,First-Line Supervisors of Retail Sales Workers,3.3579433792428572,1,BLS
+443,15-1133,"Software Developers, Systems Software",3.3560732501642865,1,BLS
+444,51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",3.3540401366857147,1,BLS
+445,31-1013,Psychiatric Aides,3.353610478071428,1,BLS
+446,11-1021,General and Operations Managers,3.352147039228573,1,BLS
+447,51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",3.349790216875001,4,BLS
+448,29-2021,Dental Hygienists,3.348579689464285,1,BLS
+449,21-1093,Social and Human Service Assistants,3.3470987419071427,1,BLS
+450,31-9092,Medical Assistants,3.3454317961714293,1,BLS
+451,51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",3.3447986244571433,1,BLS
+452,31-2011,Occupational Therapy Assistants,3.3417797353714294,1,BLS
+453,11-9061,Funeral Service Managers,3.338860576585715,1,BLS
+454,43-4131,Loan Interviewers and Clerks,3.3376383779499994,1,BLS
+455,29-2052,Pharmacy Technicians,3.3352666867714293,1,BLS
+456,39-5012,"Hairdressers, Hairstylists, and Cosmetologists",3.3344228112142864,1,BLS
+457,27-1024,Graphic Designers,3.334405914578572,1,BLS
+458,23-1022,"Arbitrators, Mediators, and Conciliators",3.3342549503142864,1,BLS
+459,53-3021,"Bus Drivers, Transit and Intercity",3.3307912940857136,1,BLS
+460,19-3041,Sociologists,3.3294299283357143,1,BLS
+461,51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",3.329050035114285,1,BLS
+462,13-2081,"Tax Examiners and Collectors, and Revenue Agents",3.3289822357428585,1,BLS
+463,39-7012,Travel Guides,3.328673290671428,1,BLS
+464,35-1012,First-Line Supervisors of Food Preparation and Serving Workers,3.321237016714285,1,BLS
+465,53-6011,Bridge and Lock Tenders,3.316305700492856,1,BLS
+466,41-3011,Advertising Sales Agents,3.315135182442856,1,BLS
+467,19-3094,Political Scientists,3.313741434400001,1,BLS
+468,51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",3.310222526914286,1,BLS
+469,49-9061,Camera and Photographic Equipment Repairers,3.3091954099285714,1,BLS
+470,43-1011,First-Line Supervisors of Office and Administrative Support Workers,3.3072997442142853,1,BLS
+471,51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",3.3070162977571425,1,BLS
+472,51-4062,"Patternmakers, Metal and Plastic",3.306493358071428,1,BLS
+473,29-2051,Dietetic Technicians,3.306341662271429,1,BLS
+474,23-1012,Judicial Law Clerks,3.3059557052285706,1,BLS
+475,31-9093,Medical Equipment Preparers,3.3021723714642865,1,BLS
+476,25-1113,"Social Work Teachers, Postsecondary",3.3010043651142866,1,BLS
+477,47-2022,Stonemasons,3.298968762928571,1,BLS
+478,51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",3.2984479519428573,1,BLS
+479,27-3043,Writers and Authors,3.296488379107143,2,BLS
+480,47-2021,Brickmasons and Blockmasons,3.295743040964285,1,BLS
+481,51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",3.2947113375714294,1,BLS
+482,11-9051,Food Service Managers,3.286651285564285,1,BLS
+483,31-9099,"Healthcare Support Workers, All Other",3.2864779223178573,2,BLS
+484,27-4013,Radio Operators,3.285725374328571,1,BLS
+485,27-1026,Merchandise Displayers and Window Trimmers,3.2833988080214294,1,BLS
+486,27-1012,Craft Artists,3.2816805518000005,1,BLS
+487,27-3011,Radio and Television Announcers,3.2809219892785726,1,BLS
+488,21-1015,Rehabilitation Counselors,3.2807685662357144,1,BLS
+489,51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",3.2803610474000005,1,BLS
+490,53-1021,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",3.274400207964286,2,BLS
+491,15-1131,Computer Programmers,3.271277762714286,1,BLS
+492,33-9011,Animal Control Workers,3.270926036592857,1,BLS
+493,13-1022,"Wholesale and Retail Buyers, Except Farm Products",3.2708533580999997,1,BLS
+494,41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",3.2703470409964286,2,BLS
+495,39-1021,First-Line Supervisors of Personal Service Workers,3.266256811403572,2,BLS
+496,25-1064,"Geography Teachers, Postsecondary",3.2592304767000013,1,BLS
+497,13-1141,"Compensation, Benefits, and Job Analysis Specialists",3.2584458212714287,1,BLS
+498,45-3021,Hunters and Trappers,3.2567570909142867,1,O*NET
+499,27-3022,Reporters and Correspondents,3.256624817871429,1,BLS
+500,21-1091,Health Educators,3.252958999514285,1,BLS
+501,13-1131,Fundraisers,3.2512491286142855,1,BLS
+502,25-1066,"Psychology Teachers, Postsecondary",3.247365663657142,1,BLS
+503,41-3099,"Sales Representatives, Services, All Other",3.242996220685715,1,BLS
+504,47-2181,Roofers,3.2421288718357157,1,BLS
+505,51-9081,Dental Laboratory Technicians,3.238428915228571,1,BLS
+506,13-2071,Credit Counselors,3.225350661528571,2,BLS
+507,51-9111,Packaging and Filling Machine Operators and Tenders,3.225158577257143,1,BLS
+508,51-9141,Semiconductor Processors,3.2224658271928566,1,BLS
+509,25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",3.2185343967857136,1,BLS
+510,27-2031,Dancers,3.215997220528572,1,BLS
+511,33-9031,Gaming Surveillance Officers and Gaming Investigators,3.2141467559571426,1,BLS
+512,53-7031,Dredge Operators,3.2139057698571443,1,BLS
+513,49-3091,Bicycle Repairers,3.2054796283357145,1,BLS
+514,25-1192,"Home Economics Teachers, Postsecondary",3.2033541617214296,1,BLS
+515,17-3012,Electrical and Electronics Drafters,3.1965242605428577,2,BLS
+516,11-9131,Postmasters and Mail Superintendents,3.1955256814000013,1,BLS
+517,51-9194,Etchers and Engravers,3.1941851496999996,1,BLS
+518,43-6011,Executive Secretaries and Executive Administrative Assistants,3.194059186278572,1,BLS
+519,51-9199,"Production Workers, All Other",3.192902111614286,1,BLS
+520,53-7051,Industrial Truck and Tractor Operators,3.192284923257142,1,BLS
+521,27-3031,Public Relations Specialists,3.188532522185715,1,BLS
+522,49-9045,"Refractory Materials Repairers, Except Brickmasons",3.184618760157142,1,BLS
+523,19-4061,Social Science Research Assistants,3.184524635921428,2,BLS
+524,51-9083,Ophthalmic Laboratory Technicians,3.1837148492857144,1,BLS
+525,31-9097,Phlebotomists,3.182224860007144,1,BLS
+526,51-9022,"Grinding and Polishing Workers, Hand",3.1820920316785712,1,BLS
+527,25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",3.1808960861071442,1,BLS
+528,25-4011,Archivists,3.1766822316428573,1,BLS
+529,25-2012,"Kindergarten Teachers, Except Special Education",3.174480089642858,1,BLS
+530,47-2151,Pipelayers,3.1739459498714284,1,BLS
+531,53-3033,Light Truck or Delivery Services Drivers,3.1734586492285715,1,BLS
+532,43-5061,"Production, Planning, and Expediting Clerks",3.167374371264286,1,BLS
+533,47-2051,Cement Masons and Concrete Finishers,3.165138897542858,1,BLS
+534,13-1032,"Insurance Appraisers, Auto Damage",3.1646507566285726,1,BLS
+535,31-1011,Home Health Aides,3.163947609957144,1,BLS
+536,47-2041,Carpet Installers,3.1626066778357145,1,BLS
+537,53-2031,Flight Attendants,3.1619905997285715,1,BLS
+538,53-7033,"Loading Machine Operators, Underground Mining",3.161396762307143,1,BLS
+539,21-2021,"Directors, Religious Activities and Education",3.1579817507571435,1,BLS
+540,25-1126,"Philosophy and Religion Teachers, Postsecondary",3.1571756778,1,BLS
+541,19-3093,Historians,3.1566344127285713,1,BLS
+542,25-1125,"History Teachers, Postsecondary",3.156337355135714,1,BLS
+543,25-1124,"Foreign Language and Literature Teachers, Postsecondary",3.1556353350285717,1,BLS
+544,51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,3.1547564442928566,1,BLS
+545,45-2091,Agricultural Equipment Operators,3.1536294594499994,1,BLS
+546,25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",3.1525014336571435,1,BLS
+547,51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",3.146945013007143,1,BLS
+548,13-1023,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",3.144724699135715,1,BLS
+549,11-9141,"Property, Real Estate, and Community Association Managers",3.1410102067428585,1,BLS
+550,13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",3.1386373352857135,1,BLS
+551,25-1081,"Education Teachers, Postsecondary",3.135906614000001,1,BLS
+552,43-5032,"Dispatchers, Except Police, Fire, and Ambulance",3.133825984614286,1,BLS
+553,25-1122,"Communications Teachers, Postsecondary",3.1237954567071426,1,BLS
+554,35-3011,Bartenders,3.118038639992858,1,BLS
+555,47-2081,Drywall and Ceiling Tile Installers,3.110917976285715,1,BLS
+556,39-3021,Motion Picture Projectionists,3.107798647642857,1,BLS
+557,51-2022,Electrical and Electronic Equipment Assemblers,3.1023110212428575,1,BLS
+558,13-1021,"Buyers and Purchasing Agents, Farm Products",3.1006959726642864,1,BLS
+559,43-9021,Data Entry Keyers,3.100066094935713,1,BLS
+560,47-5071,"Roustabouts, Oil and Gas",3.0941440620428575,1,BLS
+561,41-3021,Insurance Sales Agents,3.0938799537142856,1,BLS
+562,37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",3.093098356842857,1,BLS
+563,51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",3.0909123478285725,1,BLS
+564,47-2061,Construction Laborers,3.090461746728572,1,BLS
+565,51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",3.0839999203642865,1,BLS
+566,51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",3.0821106253428576,1,BLS
+567,47-2161,Plasterers and Stucco Masons,3.0814462129142877,1,BLS
+568,51-2093,Timing Device Assemblers and Adjusters,3.0753713683500004,1,BLS
+569,47-2071,"Paving, Surfacing, and Tamping Equipment Operators",3.0749257694285728,1,BLS
+570,29-2057,Ophthalmic Medical Technicians,3.072816372,1,BLS
+571,27-1023,Floral Designers,3.069410056914286,1,BLS
+572,39-4011,Embalmers,3.068807455264286,1,BLS
+573,51-4193,"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",3.0684441033071423,1,BLS
+574,53-6021,Parking Lot Attendants,3.0657873346285722,1,BLS
+575,47-2132,"Insulation Workers, Mechanical",3.063147857250001,1,BLS
+576,51-4052,"Pourers and Casters, Metal",3.0534889504214293,1,BLS
+577,39-1011,Gaming Supervisors,3.053266982514285,1,BLS
+578,49-9064,Watch Repairers,3.051293634400001,1,BLS
+579,31-9091,Dental Assistants,3.050937457628572,1,BLS
+580,43-5021,Couriers and Messengers,3.047241236185716,1,BLS
+581,47-3016,Helpers--Roofers,3.0455528552500004,1,BLS
+582,43-4151,Order Clerks,3.0450542974142847,1,BLS
+583,47-4031,Fence Erectors,3.0443724125500005,1,BLS
+584,47-2171,Reinforcing Iron and Rebar Workers,3.039922958135715,1,BLS
+585,25-1065,"Political Science Teachers, Postsecondary",3.037025859757144,1,BLS
+586,51-9122,"Painters, Transportation Equipment",3.0368577709142857,1,BLS
+587,43-5041,"Meter Readers, Utilities",3.035765250800001,1,BLS
+588,51-2023,Electromechanical Equipment Assemblers,3.0344767890785724,1,BLS
+589,43-4011,Brokerage Clerks,3.0330952273428564,1,BLS
+590,23-2011,Paralegals and Legal Assistants,3.0301269791357144,1,BLS
+591,53-6031,Automotive and Watercraft Service Attendants,3.026093278128574,1,BLS
+592,25-1194,"Vocational Education Teachers, Postsecondary",3.024895326864286,1,BLS
+593,49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",3.0222407113000007,1,BLS
+594,51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",3.021820495614286,1,BLS
+595,53-3031,Driver/Sales Workers,3.0190680417428575,1,BLS
+596,13-1071,Human Resources Specialists,3.015846054814286,1,BLS
+597,47-3012,Helpers--Carpenters,3.0158219920214293,1,BLS
+598,13-2053,Insurance Underwriters,3.0149075743142855,1,BLS
+599,49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",3.0147268588428577,1,BLS
+600,51-5111,Prepress Technicians and Workers,3.013592800278572,1,BLS
+601,27-3042,Technical Writers,3.008036467442856,1,BLS
+602,47-2131,"Insulation Workers, Floor, Ceiling, and Wall",3.0052466569,1,BLS
+603,27-3012,Public Address System and Other Announcers,3.00464176732143,1,BLS
+604,45-2021,Animal Breeders,3.003147804564287,1,BLS
+605,39-9032,Recreation Workers,2.9936504781357156,1,BLS
+606,25-3099,Tutors,2.9918663842285715,1,O*NET
+607,39-9041,Residential Advisors,2.9903272293214296,1,BLS
+608,47-2053,Terrazzo Workers and Finishers,2.9844571236000004,1,BLS
+609,51-9197,Tire Builders,2.982590261114286,1,BLS
+610,43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,2.9773378429642863,1,BLS
+611,47-5051,"Rock Splitters, Quarry",2.9744144434285715,1,BLS
+612,47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",2.9727517154428567,1,BLS
+613,39-3011,Gaming Dealers,2.9618404505071423,1,BLS
+614,33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",2.9606189110714274,1,BLS
+615,25-1067,"Sociology Teachers, Postsecondary",2.956391609464286,1,BLS
+616,51-3021,Butchers and Meat Cutters,2.9554408565785715,1,BLS
+617,43-4061,"Eligibility Interviewers, Government Programs",2.949618991307144,1,BLS
+618,43-4051,Customer Service Representatives,2.939477232242857,2,BLS
+619,43-4071,File Clerks,2.9394231222857146,1,BLS
+620,51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",2.9369929714642855,1,BLS
+621,47-3013,Helpers--Electricians,2.9363379366285716,1,BLS
+622,35-2013,"Cooks, Private Household",2.933113867757143,1,BLS
+623,33-3041,Parking Enforcement Workers,2.932796529464287,1,BLS
+624,41-9011,Demonstrators and Product Promoters,2.9318253988571423,1,BLS
+625,53-7081,Refuse and Recyclable Material Collectors,2.919855749735715,1,BLS
+626,51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",2.9172312204857143,1,BLS
+627,31-2012,Occupational Therapy Aides,2.9166924347357157,1,BLS
+628,43-5071,"Shipping, Receiving, and Traffic Clerks",2.9139982136785716,1,BLS
+629,51-3011,Bakers,2.9139104804357148,1,BLS
+630,27-2042,Musicians and Singers,2.904450008353572,2,BLS
+631,43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",2.8996695016714282,1,BLS
+632,33-9032,Security Guards,2.8969624274000005,1,BLS
+633,35-2012,"Cooks, Institution and Cafeteria",2.893829749328572,1,BLS
+634,51-9196,"Paper Goods Machine Setters, Operators, and Tenders",2.886945190171429,1,BLS
+635,43-3071,Tellers,2.8816598190714293,1,BLS
+636,43-4021,Correspondence Clerks,2.8735989035857155,1,BLS
+637,27-2011,Actors,2.8713617385714296,1,BLS
+638,21-1092,Probation Officers and Correctional Treatment Specialists,2.869732701400001,1,BLS
+639,31-9096,Veterinary Assistants and Laboratory Animal Caretakers,2.855190173914286,1,BLS
+640,51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",2.8497369504,1,BLS
+641,43-3011,Bill and Account Collectors,2.849237601735714,1,BLS
+642,43-3031,"Bookkeeping, Accounting, and Auditing Clerks",2.8479018702785712,1,BLS
+643,51-2092,Team Assemblers,2.8474619538142867,1,BLS
+644,47-2121,Glaziers,2.8464440250500003,1,BLS
+645,35-2014,"Cooks, Restaurant",2.8459044180285713,1,BLS
+646,43-5051,Postal Service Clerks,2.8445365510642855,1,BLS
+647,51-6051,"Sewers, Hand",2.839837149207142,1,BLS
+648,13-2072,Loan Officers,2.835913664328572,1,BLS
+649,53-7063,Machine Feeders and Offbearers,2.8303329288285726,1,BLS
+650,53-7073,Wellhead Pumpers,2.8303253108785698,1,BLS
+651,35-2015,"Cooks, Short Order",2.828547233285715,1,BLS
+652,51-6052,"Tailors, Dressmakers, and Custom Sewers",2.826398942857143,1,BLS
+653,49-3022,Automotive Glass Installers and Repairers,2.823830687335715,1,BLS
+654,41-3041,Travel Agents,2.8236528331571424,1,BLS
+655,11-3111,Compensation and Benefits Managers,2.8146933545142865,1,BLS
+656,39-9031,Fitness Trainers and Aerobics Instructors,2.813511642971428,1,BLS
+657,43-5011,Cargo and Freight Agents,2.813026827471429,2,BLS
+658,13-2082,Tax Preparers,2.805182848135714,1,BLS
+659,49-3093,Tire Repairers and Changers,2.8045314385714293,1,BLS
+660,51-3092,Food Batchmakers,2.800975500914286,1,BLS
+661,25-1191,Graduate Teaching Assistants,2.795170739257144,1,BLS
+662,51-4121,"Welders, Cutters, Solderers, and Brazers",2.7896225355285718,2,BLS
+663,41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",2.7881678435428583,1,BLS
+664,39-6012,Concierges,2.7765278830000013,1,BLS
+665,53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",2.7752920346214305,1,BLS
+666,37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,2.763814055228572,1,BLS
+667,51-3093,Food Cooking Machine Operators and Tenders,2.754676762614286,1,BLS
+668,51-9198,Helpers--Production Workers,2.754650068814286,1,BLS
+669,45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",2.747227346189286,2,BLS
+670,43-4121,"Library Assistants, Clerical",2.74064765517143,1,BLS
+671,31-1014,Nursing Assistants,2.7373785242214286,1,BLS
+672,51-6042,Shoe Machine Operators and Tenders,2.731313755921428,1,BLS
+673,31-9094,Medical Transcriptionists,2.723742402107143,1,BLS
+674,39-5094,Skincare Specialists,2.717573142185714,1,BLS
+675,41-2031,Retail Salespersons,2.716503000871429,1,BLS
+676,39-3092,Costume Attendants,2.715867018142857,1,BLS
+677,43-9071,"Office Machine Operators, Except Computer",2.7158329114285715,1,BLS
+678,51-2041,Structural Metal Fabricators and Fitters,2.713602504978572,1,BLS
+679,43-6012,Legal Secretaries,2.7087178779428576,1,BLS
+680,35-3022,"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop",2.705117222139286,2,BLS
+681,47-2141,"Painters, Construction and Maintenance",2.699434701614286,1,BLS
+682,39-3012,Gaming and Sports Book Writers and Runners,2.6811631843571435,1,BLS
+683,53-6061,"Transportation Attendants, Except Flight Attendants",2.6810866525499994,1,BLS
+684,43-4141,New Accounts Clerks,2.663348036935715,1,BLS
+685,51-6031,Sewing Machine Operators,2.660145450350001,1,BLS
+686,31-2022,Physical Therapist Aides,2.6592709365214295,1,BLS
+687,41-2021,Counter and Rental Clerks,2.6515819521142854,1,BLS
+688,13-1074,Farm Labor Contractors,2.651292474057143,1,BLS
+689,41-2012,Gaming Change Persons and Booth Cashiers,2.6488641714571433,1,BLS
+690,43-9061,"Office Clerks, General",2.6438300159928567,1,BLS
+691,43-5052,Postal Service Mail Carriers,2.6436123472714286,1,BLS
+692,47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",2.6331784557357136,1,BLS
+693,43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",2.6307165608285725,1,BLS
+694,47-2043,Floor Sanders and Finishers,2.6236389132142857,1,BLS
+695,15-2091,Mathematical Technicians,2.622001717142857,1,BLS
+696,43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",2.616010924014286,1,BLS
+697,41-9021,Real Estate Brokers,2.6129659759000003,1,BLS
+698,51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",2.6044064504214295,1,BLS
+699,25-4031,Library Technicians,2.602225863957143,1,BLS
+700,25-3021,Self-Enrichment Education Teachers,2.5985351017,1,BLS
+701,47-2142,Paperhangers,2.597108918121429,1,BLS
+702,39-1012,Slot Supervisors,2.5960244469642864,1,BLS
+703,43-4081,"Hotel, Motel, and Resort Desk Clerks",2.5899510694,1,BLS
+704,43-9041,Insurance Claims and Policy Processing Clerks,2.5882882263607145,2,BLS
+705,51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",2.586784241571429,1,BLS
+706,49-9093,"Fabric Menders, Except Garment",2.583879992178572,1,BLS
+707,43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2.5797277029857137,1,BLS
+708,31-9011,Massage Therapists,2.574016903064286,1,BLS
+709,39-6011,Baggage Porters and Bellhops,2.573553733657143,1,BLS
+710,51-4071,Foundry Mold and Coremakers,2.567532227900001,1,BLS
+711,51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",2.556427339857143,1,BLS
+712,23-2093,"Title Examiners, Abstractors, and Searchers",2.555058275292857,1,BLS
+713,47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",2.5413306447142854,1,BLS
+714,25-9041,Teacher Assistants,2.538610300592857,1,BLS
+715,31-9095,Pharmacy Aides,2.5361097014857146,1,BLS
+716,43-3041,Gaming Cage Workers,2.533570474792857,1,BLS
+717,29-2071,Medical Records and Health Information Technicians,2.533546394514286,1,BLS
+718,43-4041,"Credit Authorizers, Checkers, and Clerks",2.5277075721607143,2,BLS
+719,43-4171,Receptionists and Information Clerks,2.5173796564428574,1,BLS
+720,43-3061,Procurement Clerks,2.5154869583928563,1,BLS
+721,43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",2.514336410571429,1,BLS
+722,23-2091,Court Reporters,2.4921967942214285,1,BLS
+723,43-3051,Payroll and Timekeeping Clerks,2.485893642778571,1,BLS
+724,51-2021,"Coil Winders, Tapers, and Finishers",2.4832553803000006,1,BLS
+725,37-3011,Landscaping and Groundskeeping Workers,2.4818417210857153,1,BLS
+726,43-9022,Word Processors and Typists,2.475916304457143,1,BLS
+727,41-2011,Cashiers,2.4718327700571425,1,BLS
+728,51-9031,"Cutters and Trimmers, Hand",2.4655386512714292,1,BLS
+729,47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",2.418806786464287,1,BLS
+730,39-9021,Personal Care Aides,2.4030525262428575,1,BLS
+731,43-4111,"Interviewers, Except Eligibility and Loan",2.3912453323142864,1,BLS
+732,35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",2.3785222606642855,1,BLS
+733,31-1015,Orderlies,2.335478230292858,1,BLS
+734,43-3021,Billing and Posting Clerks,2.327374092696429,2,BLS
+735,43-6013,Medical Secretaries,2.3221964590428574,1,BLS
+736,53-7111,Mine Shuttle Car Operators,2.3196066364071433,1,BLS
+737,43-4031,"Court, Municipal, and License Clerks",2.300232017269048,3,BLS
+738,39-5011,Barbers,2.290589469149999,1,BLS
+739,47-2082,Tapers,2.2900915695857145,1,BLS
+740,51-9123,"Painting, Coating, and Decorating Workers",2.2704138489357137,1,BLS
+741,43-9081,Proofreaders and Copy Markers,2.2474191829142867,1,BLS
+742,39-2021,Nonfarm Animal Caretakers,2.245626474657143,1,BLS
+743,35-3031,Waiters and Waitresses,2.2320355778999996,1,BLS
+744,51-6011,Laundry and Dry-Cleaning Workers,2.224797618164286,1,BLS
+745,51-6041,Shoe and Leather Workers and Repairers,2.21179534335,1,BLS
+746,43-5081,Stock Clerks and Order Fillers,2.154578862230357,4,BLS
+747,43-2011,"Switchboard Operators, Including Answering Service",2.1411066860428565,1,BLS
+748,39-7011,Tour Guides and Escorts,2.1383307515857135,1,BLS
+749,33-3011,Bailiffs,2.121133873314286,1,BLS
+750,39-3031,"Ushers, Lobby Attendants, and Ticket Takers",2.1079314123857156,1,BLS
+751,35-9021,Dishwashers,2.096613487614286,1,BLS
+752,35-2021,Food Preparation Workers,2.085318581600001,1,BLS
+753,33-9091,Crossing Guards,2.0837619299142855,1,BLS
+754,43-2021,Telephone Operators,2.0830044611,1,BLS
+755,41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",2.049362314692857,1,BLS
+756,39-3091,Amusement and Recreation Attendants,2.048760372614286,1,BLS
+757,37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",2.030694560021429,1,BLS
+758,35-2011,"Cooks, Fast Food",2.025710295614286,1,BLS
+759,35-3021,"Combined Food Preparation and Serving Workers, Including Fast Food",2.017573922271428,1,BLS
+760,53-7064,"Packers and Packagers, Hand",2.005743997242857,1,BLS
+761,39-5092,Manicurists and Pedicurists,1.9718074655000004,1,BLS
+762,39-4021,Funeral Attendants,1.952845791785714,1,BLS
+763,51-6021,"Pressers, Textile, Garment, and Related Materials",1.9422904469714293,1,BLS
+764,35-3041,"Food Servers, Nonrestaurant",1.9390415680142856,1,BLS
+765,35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,1.8962865904428576,1,BLS
+766,51-3023,Slaughterers and Meat Packers,1.8957670313428572,1,BLS
+767,53-7061,Cleaners of Vehicles and Equipment,1.864328088485714,1,BLS
+768,37-2012,Maids and Housekeeping Cleaners,1.8491679595428576,1,BLS
+769,39-5093,Shampooers,1.8387298623571426,1,BLS
+770,45-2041,"Graders and Sorters, Agricultural Products",1.571948781871429,1,BLS
+771,39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",1.5152327062428574,1,BLS
+772,41-9041,Telemarketers,1.5099855007999998,1,BLS
+773,41-9012,Models,1.4169770460500006,1,BLS

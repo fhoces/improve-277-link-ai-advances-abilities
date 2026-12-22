@@ -1,0 +1,21 @@
+side,position,title,definition_change
+most,1,"Airline Pilots, Copilots, and Flight Engineers",1
+most,2,Physicists,0
+most,3,Surgeons,1
+most,4,Commercial Pilots,1
+most,5,Air Traffic Controllers,0
+most,6,"Dentists, General",0
+most,7,Biochemists and Biophysicists,0
+most,8,Oral and Maxillofacial Surgeons,0
+most,9,First-Line Supervisors of Fire Fighting and Prevention Workers,0
+most,10,Microbiologists,0
+least,1,Models,0
+least,2,Telemarketers,0
+least,3,"Locker Room, Coatroom, and Dressing Room",0
+least,4,"Graders and Sorters, Agricultural Products",0
+least,5,Shampooers,0
+least,6,Maids and Housekeeping Cleaners,0
+least,7,Cleaners of Vehicles and Equipment,0
+least,8,Slaughterers and Meat Packers,0
+least,9,Dining Room and Cafeteria Attendants and Bartender Helpers,0
+least,10,"Food Servers, Nonrestaurant",0

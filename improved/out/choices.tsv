@@ -1,0 +1,13 @@
+choice	options	chosen	why	where in the paper or package
+Target table	Table 2 of the December 2017 draft; the table of the published article	the draft's Table 2	the published article was not read, so its table, which may differ from the draft's, was not compared	draft page 22
+What counts as a match	same ten names in the same order at each end; another rule	same names, same order	Table 2 prints no scores, so names and order are what can be compared	draft page 22
+Which end of the least impacted list is number 1	the lowest score; the tenth lowest	the lowest score	fixed before the work; the draft does not say. The computed order agrees	draft page 22
+Matrix sheet	Combined; one of the four coder sheets	Combined	it is the mean of the four sheets, recomputed in all 832 cells; the readme speaks of one matrix	mapping_matrix.xlsx; do-file line 9
+Column names of the matrix	any cleaning that gives the names used in the do-file	lower case, spaces and hyphens removed	same cleaning as the do-file applies to the O*NET names; the two sets of 52 names are then equal	do-file lines 14 and 39 to 43
+Suppressed or not relevant O*NET rows	keep; drop	keep	the do-file does not filter on them	do-file lines 54 to 57
+Occupation titles	BLS 2010 list; O*NET	BLS 2010 list, O*NET for the three codes not in it	the do-file attaches no title; the printed title of code 33-1021 (rank 9 of the most impacted) is not in the O*NET file, where the code has two occupations with other titles; the other 19 titles are the same in both	20181021_bls_code_changes.xlsx, sheet 2010_code_changes
+Occupations in the correlation	all codes found in both files; hand adjustments of the Note sheet	all 770 codes found in both files	fixed before the work: the hand adjustments are not described closely enough to repeat	sheet Note of the BLS workbook
+Kind of correlation	Pearson; Spearman	Pearson	fixed before the work; the draft says only correlation coefficient	draft page 8
+OES rows in the industry part	rows marked detailed; all rows	rows marked detailed	comment in the do-file; no line of the code does it	do-file line 100
+Variables dropped at do-file line 110	skip the line; stop	skip	the shipped sheet does not hold these five variables, and the next lines compute them again	do-file line 110
+Cells with a symbol in the OES data	missing; zero	missing	employment holds ** in 5,758 cells, the mean wage holds * in 1,410 and # in 9 (the sheet does not explain the symbols); the do-file later sets missing products to zero	oes_4dnaics.xlsx; do-file lines 130 and 132

@@ -1,0 +1,3 @@
+check,got,expected,result
+"BLS: codes, ones, zeros","(820, 194, 626)","(820, 194, 626)",passed
+Table 2: definition change marks equal to the printed ones,20,20,passed

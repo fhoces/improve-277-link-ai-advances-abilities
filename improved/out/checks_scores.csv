@@ -1,0 +1,21 @@
+check,got,expected,result
+slopes: rows,16,16,passed
+slopes: names equal to the draft's Table 1,True,True,passed
+slopes: values within half a unit of the fourth decimal of Table 1,16,16,passed
+matrix: rows by ability columns,"(16, 52)","(16, 52)",passed
+matrix: category names equal to the slopes file,True,True,passed
+matrix: coder sheet has the same header and category names,"(True, True)","(True, True)",passed
+matrix: coder sheet has the same header and category names,"(True, True)","(True, True)",passed
+matrix: coder sheet has the same header and category names,"(True, True)","(True, True)",passed
+matrix: coder sheet has the same header and category names,"(True, True)","(True, True)",passed
+matrix: cells where the cached value is the mean of the four coder sheets,832,832,passed
+matrix: values,"[0.0, 0.25, 0.5, 0.75, 1.0]","[0, 0.25, 0.5, 0.75, 1]",passed
+abilities: scores,52,52,passed
+"O*NET: rows, occupations, elements","(100464, 966, 52)","(100464, 966, 52)",passed
+O*NET: rows for importance and for level,"(50232, 50232)","(50232, 50232)",passed
+O*NET: largest level and importance,"(6.38, 5.0)","(6.38, 5.0)",passed
+O*NET: ability names equal to the matrix,True,True,passed
+O*NET: occupations with a score,966,966,passed
+codes of seven characters,773,773,passed
+codes that are a mean of more than one O*NET code,96,96,passed
+codes with a title in the BLS file,770,770,passed

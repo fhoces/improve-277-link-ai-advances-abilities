@@ -1,0 +1,3 @@
+largest difference between the two calculations: 4.440892e-15 
+same order of all 773 codes: TRUE 
+correlation: 0.07277334 p: 0.04351062 n: 770 

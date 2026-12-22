@@ -1,0 +1,21 @@
+side,position,printed,computed_code,computed,score,result,computed_position_of_printed
+most,1,"Airline Pilots, Copilots, and Flight Engineers",53-2011,"Airline Pilots, Copilots, and Flight Engineers",6.537287732178573,same,1
+most,2,Physicists,19-2012,Physicists,5.907207271857144,same,2
+most,3,Surgeons,29-1067,Surgeons,5.779888380978573,same,3
+most,4,Commercial Pilots,53-2012,Commercial Pilots,5.682002058649999,same,4
+most,5,Air Traffic Controllers,53-2021,Air Traffic Controllers,5.680393888899997,same,5
+most,6,"Dentists, General",29-1021,"Dentists, General",5.414369679685715,same,6
+most,7,Biochemists and Biophysicists,19-1021,Biochemists and Biophysicists,5.265075373857144,same,7
+most,8,Oral and Maxillofacial Surgeons,29-1022,Oral and Maxillofacial Surgeons,5.206674825692859,same,8
+most,9,First-Line Supervisors of Fire Fighting and Prevention Workers,33-1021,First-Line Supervisors of Fire Fighting and Prevention Workers,5.206202396885715,same,9
+most,10,Microbiologists,19-1022,Microbiologists,5.2029732813,same,10
+least,1,Models,41-9012,Models,1.4169770460500006,same,1
+least,2,Telemarketers,41-9041,Telemarketers,1.5099855007999998,same,2
+least,3,"Locker Room, Coatroom, and Dressing Room",39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",1.5152327062428574,same,3
+least,4,"Graders and Sorters, Agricultural Products",45-2041,"Graders and Sorters, Agricultural Products",1.571948781871429,same,4
+least,5,Shampooers,39-5093,Shampooers,1.8387298623571426,same,5
+least,6,Maids and Housekeeping Cleaners,37-2012,Maids and Housekeeping Cleaners,1.8491679595428576,same,6
+least,7,Cleaners of Vehicles and Equipment,53-7061,Cleaners of Vehicles and Equipment,1.864328088485714,same,7
+least,8,Slaughterers and Meat Packers,51-3023,Slaughterers and Meat Packers,1.8957670313428572,same,8
+least,9,Dining Room and Cafeteria Attendants and Bartender Helpers,35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,1.8962865904428576,same,9
+least,10,"Food Servers, Nonrestaurant",35-3041,"Food Servers, Nonrestaurant",1.9390415680142856,same,10
