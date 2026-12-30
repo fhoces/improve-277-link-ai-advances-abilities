@@ -5,8 +5,8 @@
 | Study | A Method to Link Advances in Artificial Intelligence to Occupational Abilities |
 | Authors | Edward W. Felten, Manav Raj and Robert Seamans, 2018 |
 | Version used | The authors' draft of 21 December 2017, "Linking Advances in Artificial Intelligence to Skills, Occupations, and Industries". The published article (AEA Papers and Proceedings 108, 54-57, https://doi.org/10.1257/pandp.20181021) was not read |
-| Census score before | 4 of 7: licensed software (needs Stata) |
-| Census score after | 6 of 7: the main table comes out from the authors' inputs. Marks: "our translation", "slopes taken as shipped", "compared with the December 2017 draft" |
+| Census score before | 3 of 6: licensed software (needs Stata) |
+| Census score after | 5 of 6: the main table comes out from the authors' inputs. Marks: "our translation", "slopes taken as shipped", "compared with the December 2017 draft" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (translation, checks, report); a second check by another Claude Opus 5.6 agent on the same day; plan by Claude Fable 5.2, under the census project's improvement protocol |
 | Cost | 2.54 dollars at API list prices: 1.30 for the code and its checks and 1.24 for the second check, both of 22 December |
